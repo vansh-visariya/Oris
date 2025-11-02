@@ -1,10 +1,18 @@
 numpy
 pandas
 scikit-learn
-snscrape # for scraping tweets and reddit post
+yfinance # for fetching stock price data
 torch
 transformers # for sentiment analysis
 pandas-ta # for technical indicators
 mlflow # for model tracking and versioning
 great-expectations # for data validation
 apache-airflow # for pipeline orchestration
+matplotlib # for visualization
+seaborn # for visualization
+pytest-playwright # for browser automation
+requests # for making HTTP requests
+tqdm # for progress bars
+praw # for Reddit API access
+twikit # for Twitter data extraction
+pyyaml # for YAML configuration files

@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Data Collection - Twitter/Reddit
+# Sensitive credentials and session data
+cookies.json
+.env
+
+# Collected data files (too large for git)
+data/twitter/*.json
+data/reddit/*.json
+data/raw/*.json
+data/processed/*.json
+data/*.json
+
+# Collection logs
+logs/*.log
+logs/data_collection*.log

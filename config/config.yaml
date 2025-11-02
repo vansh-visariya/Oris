@@ -1,0 +1,56 @@
+# Data Collection Configuration
+
+# Stock symbols to track
+stocks:
+  - AAPL
+  - GOOGL
+  - MSFT
+  - TSLA
+
+# Time frame configuration (5 years)
+timeframe:
+  years: 5
+  start_date: "2020-11-02"  # Adjust based on current date
+  end_date: "2025-11-02"
+
+# Twitter (Twikit) Configuration
+twitter:
+  enabled: true
+  max_tweets_per_stock: 1000
+  language: "en"
+  search_filters:
+    - "stock"
+    - "trading"
+    - "market"
+  rate_limit_delay: 2  # seconds between requests
+
+# Reddit (PRAW) Configuration
+reddit:
+  enabled: true
+  client_id: "YOUR_REDDIT_CLIENT_ID"
+  client_secret: "YOUR_REDDIT_CLIENT_SECRET"
+  user_agent: "stock_sentiment_bot/1.0"
+  subreddits:
+    - "wallstreetbets"
+    - "stocks"
+    - "investing"
+    - "StockMarket"
+    - "options"
+  max_posts_per_stock: 1000
+  max_comments_per_post: 50
+
+# Data Storage Configuration
+storage:
+  data_dir: "data"
+  twitter_dir: "data/twitter"
+  reddit_dir: "data/reddit"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  format: "json"
+  compression: false
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  log_file: "data_collection.log"
